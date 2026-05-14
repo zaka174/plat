@@ -2,10 +2,10 @@
     background-color: rgb(0, 0, 0);
     height: 185px;
     position: relative; 
+    text-align: center;
 } 
 
 .top{
-    padding-left: 740px;
     padding-top: 15px;
 }
 
@@ -18,7 +18,7 @@
 }
 
 a{
-    margin-right: 100px;
+    /* margin-right: 100px; */
 }
 
 button{
@@ -26,15 +26,21 @@ button{
 }
 
 .back{
-    width: 1905px;
+    width: 100%;
+}
+
+.nav {
+    display: flex;       
+    margin-top: 20px;
+    margin-bottom: 20px;
+    justify-content: center;
+    padding: 0 10px;
 }
 
 #navbar ul {
     list-style: none;
-    display: flex;       
-    margin-top: 20px;
-    padding-left: 370px;
     font-weight: 650;
+    display: flex; 
 }
 
 #navbar ul li a {
@@ -54,9 +60,6 @@ button{
 }
 
 .nav-buttons {
-    position: absolute;
-    top: 138px;         
-    right: 265px;       
     font-family: Roboto, sans-serif;
     font-weight: 550; 
 }
@@ -78,9 +81,8 @@ button{
 }
 
 .content {
-    width: 1000px;
     margin: auto;
-    padding-right: 150px;
+    padding: 0 20px;
     text-align: center;
 }
 
@@ -97,11 +99,10 @@ button{
     font-size: 16px;
     line-height: 1.6;
     font-family: Roboto, sans-serif;
-    width: 1150px;
 }
 
 .foool{
-   width: 1905px;
+   width: 100%;
    padding-top: 50px;
 }
 
@@ -136,7 +137,11 @@ button{
 }
 
 
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 780px) {
+    .nav {
+        justify-content: left;
+    }
+
     #navbar {
         height: auto; 
         padding-bottom: 10px;
@@ -155,11 +160,12 @@ button{
         padding-left: 0;
         text-align: center;
         background: #000;
-        padding-bottom: 20px;
     }
 
     #navbar ul.active {
         display: flex;
+        margin-top: 32px;
+        margin-left: -40px;
     }
 
     #navbar ul li {
@@ -169,9 +175,8 @@ button{
     .nav-buttons {
         position: static;
         padding-left: 90px;
-       
         align-items: center;
-     
+        width: 590px;     
     }
 
     .top {
@@ -190,6 +195,8 @@ button{
     .login {
         margin: 8px auto;
         width: 80%;
+        padding: 7px 9px;
+        font-size: 14px;
     }
 
     .content {
